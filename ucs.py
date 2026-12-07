@@ -1,4 +1,4 @@
-"""Member 3: Uniform Cost Search."""
+"""Gaetano: Uniform Cost Search."""
 import heapq
 import itertools
 import time
