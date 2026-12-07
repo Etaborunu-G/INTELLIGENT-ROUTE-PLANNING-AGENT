@@ -1,6 +1,6 @@
 __pycache__/
 *.py[cod]
 .venv/
-results/
+results/quick/
 .DS_Store
 Thumbs.db
