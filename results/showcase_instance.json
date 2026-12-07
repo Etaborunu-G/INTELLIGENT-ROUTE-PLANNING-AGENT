@@ -1,0 +1,52 @@
+{
+  "how_to_reproduce": "Run python main.py, type these values, press Generate Map, then Run All / Compare.",
+  "selection_rule": "first seed, counting from 1, that meets the limits",
+  "limits": {
+    "num_nodes": 60,
+    "edge_probability": 0.08,
+    "min_multiplier": 1.0,
+    "max_multiplier": 3.0,
+    "min_greedy_cost_ratio": 1.5,
+    "max_astar_expansion_ratio": 0.4,
+    "min_ucs_expansions": 30
+  },
+  "settings": {
+    "num_nodes": 60,
+    "edge_probability": 0.08,
+    "min_multiplier": 1.0,
+    "max_multiplier": 3.0,
+    "seed": 54,
+    "start": 58,
+    "goal": 26
+  },
+  "expected_results": [
+    {
+      "configuration": "UCS",
+      "success": true,
+      "path_cost": 197.16080312631405,
+      "nodes_expanded": 30,
+      "path": "58 33 27 26"
+    },
+    {
+      "configuration": "Greedy",
+      "success": true,
+      "path_cost": 363.4637426003288,
+      "nodes_expanded": 13,
+      "path": "58 34 5 38 45 26"
+    },
+    {
+      "configuration": "A* (straight-line)",
+      "success": true,
+      "path_cost": 197.16080312631405,
+      "nodes_expanded": 8,
+      "path": "58 33 27 26"
+    },
+    {
+      "configuration": "A* (zero)",
+      "success": true,
+      "path_cost": 197.16080312631405,
+      "nodes_expanded": 30,
+      "path": "58 33 27 26"
+    }
+  ]
+}
