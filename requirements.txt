@@ -1,0 +1,3 @@
+# main.py needs only the standard library (with Tkinter).
+# experiments.py uses matplotlib for the charts.
+matplotlib>=3.8
