@@ -1,0 +1,171 @@
+{
+  "mode": "full",
+  "finished": "2026-12-07T14:55:38",
+  "run_seconds": 16.8,
+  "python_version": "3.14.0",
+  "matplotlib_version": "3.11.2",
+  "operating_system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel(R) Core(TM) Ultra 7 155H",
+  "logical_cpus": 22,
+  "git_commit": "ceda89845f3b76e280fd158b563f3e4f21ad0ca3",
+  "uncommitted_python_changes": false,
+  "timed_runs": 22680,
+  "settings": {
+    "sizes": [
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "repeats": 10,
+    "target_degree": 6,
+    "multipliers": [
+      1.0,
+      3.0
+    ],
+    "fixed_probability": 0.05,
+    "factor_nodes": 250,
+    "density_degrees": [
+      2,
+      3,
+      4,
+      6,
+      10,
+      20,
+      40
+    ],
+    "cost_ranges": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.5
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        10.0
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "distance_buckets": {
+      "near": [
+        0,
+        25
+      ],
+      "mid": [
+        40,
+        60
+      ],
+      "far": [
+        75,
+        142
+      ]
+    }
+  },
+  "endpoint_seed_factor": 10007,
+  "traffic_grid": {
+    "seed": 3720,
+    "normal_multipliers": [
+      1.0,
+      1.2
+    ],
+    "congested_multipliers": [
+      4.0,
+      6.0
+    ],
+    "congested_rows_and_columns": [
+      5,
+      10
+    ],
+    "pairs": [
+      [
+        "west_to_east",
+        112,
+        127,
+        true
+      ],
+      [
+        "south_to_north",
+        8,
+        248,
+        true
+      ],
+      [
+        "diagonal_up",
+        0,
+        255,
+        true
+      ],
+      [
+        "diagonal_down",
+        240,
+        15,
+        true
+      ],
+      [
+        "off_centre",
+        98,
+        157,
+        true
+      ],
+      [
+        "bottom_edge",
+        0,
+        15,
+        false
+      ],
+      [
+        "below_block",
+        33,
+        46,
+        false
+      ]
+    ]
+  },
+  "showcase_limits": {
+    "num_nodes": 60,
+    "edge_probability": 0.08,
+    "min_multiplier": 1.0,
+    "max_multiplier": 3.0,
+    "min_greedy_cost_ratio": 1.5,
+    "max_astar_expansion_ratio": 0.4,
+    "min_ucs_expansions": 30
+  }
+}
